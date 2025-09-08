@@ -1,0 +1,15 @@
+.brand-logo {
+  max-height: 80px;
+}
+
+.btn-primary {
+  background-color: #fc6161;
+  border: solid 1px #fc6161;
+}
+
+.btn-primary:focus,
+.btn-primary:hover,
+.btn-primary:active {
+  background-color: #fb4b4b !important;
+  border: solid 1px #fb4b4b;
+}
